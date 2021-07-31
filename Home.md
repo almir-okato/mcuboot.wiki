@@ -52,7 +52,7 @@ sudo apt install git python3 python3-pip cmake ninja-build
 1. Clone the repository:
 
 ```
-git clone -b feature/esp32_support_unsegmented_image https://gitlab.espressif.cn:6688/idf/mcuboot.git
+git clone -b feature/esp32s2_support https://github.com/almir-okato/mcuboot.git
 ```
 
 2. Install the additional dependencies needed by MCUboot:
